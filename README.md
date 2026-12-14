@@ -20,3 +20,7 @@ Client -> API Gateway (8080) -> Eureka (8761) -> Issue Service / User Service
 2. Start Issue Service & User Service
 3. Start API Gateway - 8080
 4. Test: GET http://localhost:8080/issues
+
+
+
+Built by Khushi
